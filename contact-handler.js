@@ -8,20 +8,20 @@ async function checkBackendStatus() {
     statusDiv.className = 'api-status checking';
     
     try {
-        const response = await fetch('https://gcse-contact-api.onrender.com/api/health', {
+        const response = await fetch('https://gcse-contact-backend.onrender.com/api/health', {
             method: 'GET',
             headers: { 'Content-Type': 'application/json' }
         });
         
         if (response.ok) {
             statusDiv.className = 'api-status online';
-            statusText.textContent = 'âœ“ Contact form is ready';
+            statusText.textContent = 'âœ?Contact form is ready';
         } else {
             throw new Error('API not responding');
         }
     } catch (error) {
         statusDiv.className = 'api-status offline';
-        statusText.textContent = 'âœ— Contact form offline - Deploy backend to Render';
+        statusText.textContent = 'âœ?Contact form offline - Deploy backend to Render';
         console.error('Backend status check failed:', error);
     }
 }
@@ -48,7 +48,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     statusDiv.className = 'contact-status';
     
     try {
-        const response = await fetch('https://gcse-contact-api.onrender.com/api/contact', {
+        const response = await fetch('https://gcse-contact-backend.onrender.com/api/contact', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -60,7 +60,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
         
         if (response.ok) {
             statusDiv.className = 'contact-status success';
-            statusDiv.textContent = 'âœ“ Message sent successfully! We will reply soon.';
+            statusDiv.textContent = 'âœ?Message sent successfully! We will reply soon.';
             this.reset();
             // Recheck backend status
             checkBackendStatus();
@@ -69,7 +69,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
         }
     } catch (error) {
         statusDiv.className = 'contact-status error';
-        statusDiv.textContent = 'âœ— Failed to send. Email us directly at drgdswfrgg@gmail.com';
+        statusDiv.textContent = 'âœ?Failed to send. Email us directly at drgdswfrgg@gmail.com';
         console.error('Error:', error);
     } finally {
         submitBtn.disabled = false;
