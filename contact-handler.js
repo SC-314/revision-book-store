@@ -1,4 +1,38 @@
 // Contact Form Handler for Revision Book Store
+
+// Check backend API status
+async function checkBackendStatus() {
+    const statusDiv = document.getElementById('apiStatus');
+    const statusText = statusDiv.querySelector('.status-text');
+    
+    statusDiv.className = 'api-status checking';
+    
+    try {
+        const response = await fetch('https://gcse-contact-api.onrender.com/api/health', {
+            method: 'GET',
+            headers: { 'Content-Type': 'application/json' }
+        });
+        
+        if (response.ok) {
+            statusDiv.className = 'api-status online';
+            statusText.textContent = '✓ Contact form is ready';
+        } else {
+            throw new Error('API not responding');
+        }
+    } catch (error) {
+        statusDiv.className = 'api-status offline';
+        statusText.textContent = '✗ Contact form offline - Deploy backend to Render';
+        console.error('Backend status check failed:', error);
+    }
+}
+
+// Check status on page load
+checkBackendStatus();
+
+// Recheck every 30 seconds
+setInterval(checkBackendStatus, 30000);
+
+// Contact form submission
 document.getElementById('contactForm').addEventListener('submit', async function(e) {
     e.preventDefault();
     
@@ -28,6 +62,8 @@ document.getElementById('contactForm').addEventListener('submit', async function
             statusDiv.className = 'contact-status success';
             statusDiv.textContent = '✓ Message sent successfully! We will reply soon.';
             this.reset();
+            // Recheck backend status
+            checkBackendStatus();
         } else {
             throw new Error(data.error || 'Failed to send');
         }
@@ -40,3 +76,4 @@ document.getElementById('contactForm').addEventListener('submit', async function
         submitBtn.textContent = 'Send Message';
     }
 });
+

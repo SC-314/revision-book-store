@@ -35,10 +35,10 @@
                 <h2>Featured Books</h2>
                 <div class="book-grid">
                     <div class="book-card featured-book">
-                        <div class="book-cover book-preview">
+                        <div class="book-cover book-preview-img">
+                            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&h=300&fit=crop" alt="Complete GCSE Mathematics" class="featured-thumbnail-image">
                             <div class="preview-badge">NEW</div>
-                            <div class="preview-content">
-                                <h4>📐</h4>
+                            <div class="preview-overlay-content">
                                 <div class="preview-text">
                                     <p><strong>Complete GCSE Mathematics</strong></p>
                                     <p style="font-size: 0.75rem; margin-top: 0.5rem;">Foundation & Higher Tier</p>
@@ -154,6 +154,10 @@
         <section id="contact" class="contact-section">
             <div class="container">
                 <h2>Contact Us</h2>
+                <div id="apiStatus" class="api-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Checking backend status...</span>
+                </div>
                 <form id="contactForm" class="contact-form">
                     <input type="text" id="contactName" name="name" placeholder="Your Name" required>
                     <input type="email" id="contactEmail" name="email" placeholder="Your Email" required>
