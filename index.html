@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revision Book Store - Your Learning Companion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">📚 Revision Book Store</h1>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#books">Books</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome to Revision Book Store</h2>
+                <p>Your one-stop destination for quality revision materials and study guides</p>
+                <button class="cta-button">Browse Books</button>
+            </div>
+        </section>
+
+        <section id="books" class="books-section">
+            <div class="container">
+                <h2>Featured Books</h2>
+                <div class="book-grid">
+                    <div class="book-card featured-book">
+                        <div class="book-cover book-preview">
+                            <div class="preview-badge">NEW</div>
+                            <div class="preview-content">
+                                <h4>📐</h4>
+                                <div class="preview-text">
+                                    <p><strong>Complete GCSE Mathematics</strong></p>
+                                    <p style="font-size: 0.75rem; margin-top: 0.5rem;">Foundation & Higher Tier</p>
+                                    <p style="font-size: 0.7rem; margin-top: 0.5rem;">90 Chapters • 589 Pages</p>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>Complete GCSE Mathematics</h3>
+                        <p class="description">589-page comprehensive textbook covering all Foundation & Higher tier topics. Includes worked examples, practice questions, full solutions, formula sheets, and glossary.</p>
+                        <div class="book-features">
+                            <span class="feature-tag">✓ All 90 chapters</span>
+                            <span class="feature-tag">✓ Worked examples</span>
+                            <span class="feature-tag">✓ Full solutions</span>
+                        </div>
+                        <p class="price">FREE DOWNLOAD</p>
+                        <a href="gcse_mathematics_textbook.pdf" download class="buy-button primary-button">Download PDF (2.2 MB)</a>
+                        <button class="preview-button" onclick="showPreview()">📄 Preview Contents</button>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img mathematics-thumb">
+                            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&h=300&fit=crop" alt="Mathematics Revision Guide" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">Mathematics Revision Guide</div>
+                            </div>
+                        </div>
+                        <h3>Mathematics Revision Guide</h3>
+                        <p class="price">FREE</p>
+                        <a href="mathematics_revision_guide.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img science-thumb">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&h=300&fit=crop" alt="Science Study Notes" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">Science Study Notes</div>
+                            </div>
+                        </div>
+                        <h3>Science Study Notes</h3>
+                        <p class="price">FREE</p>
+                        <a href="science_study_notes.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img history-thumb">
+                            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=400&h=300&fit=crop" alt="History Complete Guide" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">History Complete Guide</div>
+                            </div>
+                        </div>
+                        <h3>History Complete Guide</h3>
+                        <p class="price">FREE</p>
+                        <a href="history_complete_guide.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img computer-thumb">
+                            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=300&fit=crop" alt="Computer Science Essentials" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">Computer Science Essentials</div>
+                            </div>
+                        </div>
+                        <h3>Computer Science Essentials</h3>
+                        <p class="price">FREE</p>
+                        <a href="computer_science_essentials.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img english-thumb">
+                            <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=400&h=300&fit=crop" alt="English Literature Notes" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">English Literature Notes</div>
+                            </div>
+                        </div>
+                        <h3>English Literature Notes</h3>
+                        <p class="price">FREE</p>
+                        <a href="english_literature_notes.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover book-thumbnail-img art-thumb">
+                            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&h=300&fit=crop" alt="Art & Design Portfolio" class="thumbnail-image">
+                            <div class="thumbnail-overlay">
+                                <div class="thumb-title">Art & Design Portfolio</div>
+                            </div>
+                        </div>
+                        <h3>Art & Design Portfolio</h3>
+                        <p class="price">FREE</p>
+                        <a href="art_and_design_portfolio.pdf" download class="buy-button">Download Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Us</h2>
+                <p>Revision Book Store has been helping students succeed since 2020. We curate the best study materials, revision guides, and educational resources to support your learning journey.</p>
+                <div class="features">
+                    <div class="feature">
+                        <span class="feature-icon">✅</span>
+                        <h3>Quality Content</h3>
+                        <p>Expertly written and reviewed materials</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🚀</span>
+                        <h3>Fast Delivery</h3>
+                        <p>Instant digital downloads available</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">💯</span>
+                        <h3>Exam Success</h3>
+                        <p>Proven methods for better grades</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="contactName" name="name" placeholder="Your Name" required>
+                    <input type="email" id="contactEmail" name="email" placeholder="Your Email" required>
+                    <textarea id="contactMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Send Message</button>
+                    <div id="contactStatus" class="contact-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Revision Book Store. All rights reserved.</p>
+            <p>Deployed with ❤️ using Vercel</p>
+        </div>
+    </footer>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="preview-modal">
+        <div class="preview-content-box">
+            <button class="close-preview" onclick="closePreview()">✕</button>
+            <h2>📐 Complete GCSE Mathematics - Table of Contents</h2>
+            <div style="margin-bottom: 2rem;">
+                <p><strong>589 pages • 90 comprehensive chapters</strong></p>
+                <p style="color: #666; margin-top: 0.5rem;">Foundation & Higher Tier coverage</p>
+            </div>
+            <ul>
+                <li><strong>PART 1: NUMBER (17 chapters)</strong><br>
+                    Types of Numbers, Place Value, Operations, Negatives, Factors & Multiples, HCF & LCM, Fractions, Decimals, Percentages, Percentage Change, Reverse Percentages, Ratio & Proportion, Standard Form, Rounding & Estimation, Bounds & Error Intervals, Surds, Indices & Index Laws</li>
+                <li><strong>PART 2: ALGEBRA (22 chapters)</strong><br>
+                    Algebraic Notation, Simplifying, Expanding Brackets, Factorising, Substitution, Forming Equations, Linear Equations, Equations with Brackets, Rearranging Formulae, Inequalities, Sequences, Arithmetic & Quadratic Sequences, Linear & Real-life Graphs, Simultaneous Equations, Quadratic Equations, Completing the Square, Algebraic Fractions, Proof, Functions, Iteration</li>
+                <li><strong>PART 3: RATIO, PROPORTION & RATES (11 chapters)</strong><br>
+                    Ratio Fundamentals, Sharing in Ratio, Direct & Inverse Proportion, Compound Measures, Speed/Distance/Time, Density/Mass/Volume, Pressure, Best Buys, Scale Drawings, Growth & Decay</li>
+                <li><strong>PART 4: GEOMETRY & MEASURES (19 chapters)</strong><br>
+                    Angles, Parallel Lines, Polygons, Triangles & Quadrilaterals, Constructions & Loci, Perimeter & Area, Circles, Arc Length & Sectors, Surface Area, Volume, Pythagoras, Trigonometry, Exact Trig Values, Bearings, Transformations, Congruence & Similarity, Circle Theorems, Vectors, Geometrical Proof</li>
+                <li><strong>PART 5: PROBABILITY (9 chapters)</strong><br>
+                    Basic Probability, Sample Spaces, Relative Frequency, Expected Frequency, Combined Events, Tree Diagrams, Conditional Probability, Venn Diagrams, Set Notation</li>
+                <li><strong>PART 6: STATISTICS (12 chapters)</strong><br>
+                    Types of Data, Sampling Methods, Frequency Tables, Mean/Median/Mode/Range, Grouped Data, Statistical Diagrams, Pie Charts, Scatter Graphs & Correlation, Time Series, Histograms, Cumulative Frequency, Box Plots & IQR</li>
+            </ul>
+            <div style="margin-top: 2rem; padding: 1rem; background: #f0f0f0; border-radius: 5px;">
+                <p><strong>Each chapter includes:</strong></p>
+                <ul style="margin-top: 0.5rem;">
+                    <li>✓ Full theory and explanations</li>
+                    <li>✓ 7+ worked examples</li>
+                    <li>✓ Common mistakes guidance</li>
+                    <li>✓ Exam technique tips</li>
+                    <li>✓ 18+ practice questions</li>
+                    <li>✓ Complete solutions</li>
+                </ul>
+            </div>
+            <div style="margin-top: 1.5rem; text-align: center;">
+                <a href="gcse_mathematics_textbook.pdf" download class="primary-button" style="display: inline-block; padding: 1rem 2rem;">Download Full PDF Now (2.2 MB)</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="contact-handler.js"></script>
+</body>
+</html>
