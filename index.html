@@ -155,16 +155,18 @@
         <section id="contact" class="contact-section">
             <div class="container">
                 <h2>Contact Us</h2>
-                <div id="apiStatus" class="api-status">
+                <div id="apiStatus" class="api-status online">
                     <span class="status-dot"></span>
-                    <span class="status-text">Checking backend status...</span>
+                    <span class="status-text">✓ Contact form is ready (FormSubmit)</span>
                 </div>
-                <form id="contactForm" class="contact-form">
-                    <input type="text" id="contactName" name="name" placeholder="Your Name" required>
-                    <input type="email" id="contactEmail" name="email" placeholder="Your Email" required>
-                    <textarea id="contactMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+                <form action="https://formsubmit.co/drgdswfrgg@gmail.com" method="POST" class="contact-form">
+                    <input type="hidden" name="_subject" value="New message from Revision Book Store">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="box">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
                     <button type="submit" class="submit-button">Send Message</button>
-                    <div id="contactStatus" class="contact-status"></div>
                 </form>
             </div>
         </section>
